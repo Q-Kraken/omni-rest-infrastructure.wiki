@@ -17,7 +17,16 @@ All four hostnames resolve to **51.79.102.231**. On the verification date, each 
 
 ## Admin access
 
-Use the **Owner login** link for the intended restaurant. Usernames and passwords are supplied privately. This wiki is public, so active passwords are not stored here.
+Use the **Owner login** link for the intended restaurant. Credentials are kept in **Bitwarden → Omni-rest-infra → Default collection**. The links below open private vault entries and require authorized Bitwarden access. This wiki is public, so active passwords are not stored here.
+
+| Restaurant | Admin username | Private login and password |
+| --- | --- | --- |
+| Alfy's Noodle House | `owner@omni-rest.51-79-102-231.sslip.io` | [Open Bitwarden entry](https://vault.bitwarden.com/#/organizations/6ab68573-7b07-4f47-a597-b4ef017ad49e/vault?type=login&action=view&itemId=cfbda758-5f35-4715-a5d7-b4ef017bcdcb) |
+| Logan Corner Restaurant | `owner@logan-corner.51-79-102-231.sslip.io` | [Open Bitwarden entry](https://vault.bitwarden.com/#/organizations/6ab68573-7b07-4f47-a597-b4ef017ad49e/vault?type=login&action=view&itemId=5a946f3e-f5fe-4fbf-aec7-b4ef017d51d8) |
+| Juvian's Restaurant | `owner@juvians-restaurant.51-79-102-231.sslip.io` | [Open Bitwarden entry](https://vault.bitwarden.com/#/organizations/6ab68573-7b07-4f47-a597-b4ef017ad49e/vault?type=login&action=view&itemId=dea9eced-d047-486f-9672-b4ef017b272b) |
+| Mangkok International Cuisine | `owner@mangkok-international-cuisine.51-79-102-231.sslip.io` | [Open Bitwarden entry](https://vault.bitwarden.com/#/organizations/6ab68573-7b07-4f47-a597-b4ef017ad49e/vault?type=login&action=view&itemId=a6d27b22-04a7-431d-b56e-b4ef017e97e5) |
+
+Mangkok's new account was provisioned and tested on **26 October 2026**, including login, session, admin access and a single active membership for Mangkok. Its Bitwarden URI uses **Host** matching to keep autofill specific to the Mangkok hostname. The other three vault entries already existed and were not changed or retested during this update.
 
 ## Shared hosting and routing
 
